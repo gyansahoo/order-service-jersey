@@ -1,0 +1,40 @@
+ # IDE Settings (Eclipse, IntelliJ, VS Code)
+.idea/
+.eclipse/
+.classpath
+.project
+.settings/
+.sts4-cache/
+.vscode/
+
+# Build Artifacts (Maven and others)
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+
+# System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and Temporary Files
+logs/
+*.log
+*.tmp
+*~
+
+# Environment and Secret Files
+.env
+*.properties.local
+*.yml.local
+application.properties.example # Optionally ignore example files if they don't contain sensitive info
+
+# Maven Wrapper
+# The .mvn directory itself can be committed, but some transient properties can be ignored.
+.mvn/timing.properties
+
